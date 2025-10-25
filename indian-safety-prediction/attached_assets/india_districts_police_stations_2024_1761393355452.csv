@@ -1,0 +1,782 @@
+state_or_ut,district,headquarters,police_station_count_2024
+Andhra Pradesh,Alluri Sitharama Raju,Paderu,51
+Andhra Pradesh,Anakapalli,Anakapalli,47
+Andhra Pradesh,Ananthapuramu,Ananthapuramu,44
+Andhra Pradesh,Annamayya,Rayachoti,43
+Andhra Pradesh,Bapatla,Bapatla,40
+Andhra Pradesh,Chittoor,Chittoor,37
+Andhra Pradesh,Dr. B.R. Ambedkar Konaseema,Amalapuram,47
+Andhra Pradesh,East Godavari,Rajamahendravaram,42
+Andhra Pradesh,Eluru,Eluru,43
+Andhra Pradesh,Guntur,Guntur,39
+Andhra Pradesh,Kakinada,Kakinada,36
+Andhra Pradesh,Krishna,Machilipatnam,38
+Andhra Pradesh,Kurnool,Kurnool,37
+Andhra Pradesh,Nandyal,Nandyal,46
+Andhra Pradesh,Nellore,Nellore,46
+Andhra Pradesh,NTR,Vijayawada,38
+Andhra Pradesh,Palnadu,Narasaraopet,44
+Andhra Pradesh,Parvathipuram Manyam,Parvathipuram,38
+Andhra Pradesh,Prakasam,Ongole,42
+Andhra Pradesh,Srikakulam,Srikakulam,45
+Andhra Pradesh,Sri Sathya Sai,Puttaparthi,40
+Andhra Pradesh,Tirupati,Tirupati,38
+Andhra Pradesh,Visakhapatnam,Visakhapatnam,38
+Andhra Pradesh,Vizianagaram,Vizianagaram,39
+Andhra Pradesh,West Godavari,Bhimavaram,46
+Andhra Pradesh,YSR Kadapa,Kadapa,41
+Arunachal Pradesh,Anjaw,Hawai,16
+Arunachal Pradesh,Changlang,Changlang,4
+Arunachal Pradesh,East Kameng,Seppa,5
+Arunachal Pradesh,East Siang,Pasighat,4
+Arunachal Pradesh,Kamle,Raga,5
+Arunachal Pradesh,Kra Daadi,Palin,4
+Arunachal Pradesh,Kurung Kumey,Koloriang,4
+Arunachal Pradesh,Lepa Rada,Basar,5
+Arunachal Pradesh,Lohit,Tezu,4
+Arunachal Pradesh,Longding,Longding,4
+Arunachal Pradesh,Lower Dibang Valley,Roing,4
+Arunachal Pradesh,Lower Siang,Likabali,4
+Arunachal Pradesh,Lower Subansiri,Ziro,4
+Arunachal Pradesh,Namsai,Namsai,3
+Arunachal Pradesh,Pakke-Kessang,Lemmi,4
+Arunachal Pradesh,Papum Pare,Yupia,4
+Arunachal Pradesh,Shi Yomi,Tato,4
+Arunachal Pradesh,Siang,Boleng,4
+Arunachal Pradesh,Tawang,Tawang,4
+Arunachal Pradesh,Tirap,Khonsa,4
+Arunachal Pradesh,Upper Dibang Valley,Anini,4
+Arunachal Pradesh,Upper Siang,Yingkiong,5
+Arunachal Pradesh,Upper Subansiri,Daporijo,5
+Arunachal Pradesh,West Kameng,Bomdila,5
+Arunachal Pradesh,West Siang,Aalo,4
+Arunachal Pradesh,Keyi Panyor,Yachuli,4
+Arunachal Pradesh,Bichom,Napangphung,4
+Assam,Baksa,Mushalpur,19
+Assam,Bajali,Pathsala,10
+Assam,Barpeta,Barpeta,10
+Assam,Biswanath,Biswanath Chariali,10
+Assam,Bongaigaon,Bongaigaon,10
+Assam,Cachar,Silchar,9
+Assam,Charaideo,Sonari,10
+Assam,Chirang,Kajalgaon,8
+Assam,Darrang,Mangaldoi,10
+Assam,Dhemaji,Dhemaji,9
+Assam,Dhubri,Dhubri,9
+Assam,Dibrugarh,Dibrugarh,9
+Assam,Dima Hasao,Haflong,8
+Assam,Goalpara,Goalpara,10
+Assam,Golaghat,Golaghat,9
+Assam,Hailakandi,Hailakandi,9
+Assam,Hojai,Sankardev Nagar,7
+Assam,Jorhat,Jorhat,10
+Assam,Kamrup,Amingaon,8
+Assam,Kamrup Metropolitan,Guwahati,9
+Assam,Karbi Anglong,Diphu,9
+Assam,Karimganj,Karimganj,9
+Assam,Kokrajhar,Kokrajhar,8
+Assam,Lakhimpur,North Lakhimpur,10
+Assam,Majuli,Garamur,10
+Assam,Morigaon,Marigaon,9
+Assam,Nagaon,Nagaon,9
+Assam,Nalbari,Nalbari,9
+Assam,Sivasagar,Sibsagar,9
+Assam,Sonitpur,Tezpur,9
+Assam,South Salmara-Mankachar,Hatsingimari,8
+Assam,Tamulpur,Tamulpur,10
+Assam,Tinsukia,Tinsukia,9
+Assam,Udalguri,Udalguri,8
+Assam,West Karbi Anglong,Hamren,9
+Bihar,Araria,Araria,21
+Bihar,Arwal,Arwal,25
+Bihar,Aurangabad,Aurangabad,29
+Bihar,Banka,Banka,25
+Bihar,Begusarai,Begusarai,32
+Bihar,Bhagalpur,Bhagalpur,27
+Bihar,Bhojpur,Arrah,29
+Bihar,Buxar,Buxar,30
+Bihar,Darbhanga,Darbhanga,30
+Bihar,East Champaran,Motihari,24
+Bihar,Gaya,Gaya,31
+Bihar,Gopalganj,Gopalganj,31
+Bihar,Jamui,Jamui,26
+Bihar,Jehanabad,Jehanabad,30
+Bihar,Kaimur,Bhabua,31
+Bihar,Katihar,Katihar,30
+Bihar,Khagaria,Khagaria,24
+Bihar,Kishanganj,Kishanganj,27
+Bihar,Lakhisarai,Lakhisarai,25
+Bihar,Madhepura,Madhepura,31
+Bihar,Madhubani,Madhubani,30
+Bihar,Munger,Munger,27
+Bihar,Muzaffarpur,Muzaffarpur,28
+Bihar,Nalanda,Bihar Sharif,28
+Bihar,Nawada,Nawada,30
+Bihar,Patna,Patna,28
+Bihar,Purnia,Purnia,30
+Bihar,Rohtas,Sasaram,30
+Bihar,Saharsa,Saharsa,29
+Bihar,Samastipur,Samastipur,25
+Bihar,Saran,Chhapra,31
+Bihar,Sheikhpura,Sheikhpura,31
+Bihar,Sheohar,Sheohar,26
+Bihar,Sitamarhi,Sitamarhi,28
+Bihar,Siwan,Siwan,32
+Bihar,Supaul,Supaul,26
+Bihar,Vaishali,Hajipur,24
+Bihar,West Champaran,Bettiah,26
+Chhattisgarh,Balod,Balod,29
+Chhattisgarh,Baloda Bazar,Baloda Bazar,15
+Chhattisgarh,Balrampur-Ramanujganj,Balrampur,13
+Chhattisgarh,Bastar,Jagdalpur,15
+Chhattisgarh,Bemetara,Bemetara,15
+Chhattisgarh,Bijapur,Bijapur,16
+Chhattisgarh,Bilaspur,Bilaspur,16
+Chhattisgarh,Dantewada,Dantewada,13
+Chhattisgarh,Dhamtari,Dhamtari,14
+Chhattisgarh,Durg,Durg,13
+Chhattisgarh,Gariaband,Gariaband,14
+Chhattisgarh,Gaurela-Pendra-Marwahi,Gaurela,14
+Chhattisgarh,Janjgir-Champa,Janjgir,15
+Chhattisgarh,Jashpur,Jashpur Nagar,14
+Chhattisgarh,Kabirdham,Kawardha,14
+Chhattisgarh,Kanker,Kanker,12
+Chhattisgarh,Khairagarh-Chhuikhadan-Gandai,Khairagarh,14
+Chhattisgarh,Kondagaon,Kondagaon,16
+Chhattisgarh,Korba,Korba,12
+Chhattisgarh,Korea,Baikunthpur,14
+Chhattisgarh,Mahasamund,Mahasamund,13
+Chhattisgarh,Manendragarh-Chirmiri-Bharatpur,Manendragarh,15
+Chhattisgarh,Mohla-Manpur-Ambagarh Chowki,Mohla,15
+Chhattisgarh,Mungeli,Mungeli,14
+Chhattisgarh,Narayanpur,Narayanpur,13
+Chhattisgarh,Raigarh,Raigarh,14
+Chhattisgarh,Raipur,Raipur,13
+Chhattisgarh,Rajnandgaon,Rajnandgaon,14
+Chhattisgarh,Sarangarh-Bilaigarh,Sarangarh,14
+Chhattisgarh,Sakti,Sakti,16
+Chhattisgarh,Sukma,Sukma,15
+Chhattisgarh,Surajpur,Surajpur,14
+Chhattisgarh,Surguja,Ambikapur,12
+Goa,North Goa,Panaji,26
+Goa,South Goa,Margao,22
+Gujarat,Ahmedabad,Ahmedabad,27
+Gujarat,Amreli,Amreli,34
+Gujarat,Anand,Anand,31
+Gujarat,Aravalli,Modasa,34
+Gujarat,Banaskantha,Palanpur,32
+Gujarat,Bharuch,Bharuch,26
+Gujarat,Bhavnagar,Bhavnagar,34
+Gujarat,Botad,Botad,33
+Gujarat,Chhota Udaipur,Chhota Udaipur,34
+Gujarat,Dahod,Dahod,32
+Gujarat,Dang,Ahwa,29
+Gujarat,Devbhumi Dwarka,Khambhalia,34
+Gujarat,Gandhinagar,Gandhinagar,31
+Gujarat,Gir Somnath,Veraval,31
+Gujarat,Jamnagar,Jamnagar,30
+Gujarat,Junagadh,Junagadh,33
+Gujarat,Kheda,Nadiad,32
+Gujarat,Kutch,Bhuj,27
+Gujarat,Mahisagar,Lunavada,33
+Gujarat,Mehsana,Mehsana,26
+Gujarat,Morbi,Morbi,27
+Gujarat,Narmada,Rajpipla,34
+Gujarat,Navsari,Navsari,26
+Gujarat,Panchmahal,Godhra,32
+Gujarat,Patan,Patan,28
+Gujarat,Porbandar,Porbandar,29
+Gujarat,Rajkot,Rajkot,29
+Gujarat,Sabarkantha,Himatnagar,31
+Gujarat,Surat,Surat,26
+Gujarat,Surendranagar,Surendranagar,27
+Gujarat,Tapi,Vyara,32
+Gujarat,Vadodara,Vadodara,33
+Gujarat,Valsad,Valsad,31
+Gujarat,Vav-Tharad,Tharad,30
+Haryana,Ambala,Ambala,28
+Haryana,Bhiwani,Bhiwani,15
+Haryana,Charkhi Dadri,Charkhi Dadri,12
+Haryana,Faridabad,Faridabad,12
+Haryana,Fatehabad,Fatehabad,12
+Haryana,Gurugram,Gurugram,12
+Haryana,Hisar,Hisar,15
+Haryana,Jhajjar,Jhajjar,12
+Haryana,Jind,Jind,16
+Haryana,Kaithal,Kaithal,13
+Haryana,Karnal,Karnal,14
+Haryana,Kurukshetra,Kurukshetra,14
+Haryana,Mahendragarh,Narnaul,15
+Haryana,Nuh,Nuh,13
+Haryana,Palwal,Palwal,14
+Haryana,Panchkula,Panchkula,12
+Haryana,Panipat,Panipat,16
+Haryana,Rewari,Rewari,13
+Haryana,Rohtak,Rohtak,12
+Haryana,Sirsa,Sirsa,13
+Haryana,Sonipat,Sonipat,15
+Haryana,Yamunanagar,Yamunanagar,13
+Himachal Pradesh,Bilaspur,Bilaspur,19
+Himachal Pradesh,Chamba,Chamba,11
+Himachal Pradesh,Hamirpur,Hamirpur,9
+Himachal Pradesh,Kangra,Dharamshala,10
+Himachal Pradesh,Kinnaur,Reckong Peo,12
+Himachal Pradesh,Kullu,Kullu,10
+Himachal Pradesh,Lahaul and Spiti,Keylong,12
+Himachal Pradesh,Mandi,Mandi,9
+Himachal Pradesh,Shimla,Shimla,10
+Himachal Pradesh,Sirmaur,Nahan,11
+Himachal Pradesh,Solan,Solan,9
+Himachal Pradesh,Una,Una,11
+Jharkhand,Bokaro,Bokaro,44
+Jharkhand,Chatra,Chatra,19
+Jharkhand,Deoghar,Deoghar,19
+Jharkhand,Dhanbad,Dhanbad,20
+Jharkhand,Dumka,Dumka,21
+Jharkhand,East Singhbhum,Jamshedpur,20
+Jharkhand,Garhwa,Garhwa,20
+Jharkhand,Giridih,Giridih,22
+Jharkhand,Godda,Godda,18
+Jharkhand,Gumla,Gumla,20
+Jharkhand,Hazaribag,Hazaribag,18
+Jharkhand,Jamtara,Jamtara,19
+Jharkhand,Khunti,Khunti,23
+Jharkhand,Koderma,Koderma,20
+Jharkhand,Latehar,Latehar,21
+Jharkhand,Lohardaga,Lohardaga,19
+Jharkhand,Pakur,Pakur,18
+Jharkhand,Palamu,Daltonganj,21
+Jharkhand,Ramgarh,Ramgarh,19
+Jharkhand,Ranchi,Ranchi,17
+Jharkhand,Sahibganj,Sahebganj,22
+Jharkhand,Seraikela-Kharsawan,Seraikela,18
+Jharkhand,Simdega,Simdega,20
+Jharkhand,West Singhbhum,Chaibasa,18
+Karnataka,Bagalkot,Bagalkote,51
+Karnataka,Ballari,Ballari,30
+Karnataka,Belagavi,Belgaum,34
+Karnataka,Bangalore Rural,Bangalore,27
+Karnataka,Bangalore Urban,Bangalore,33
+Karnataka,Bidar,Bidar,29
+Karnataka,Chamarajanagar,Chamarajanagar,27
+Karnataka,Chikkaballapur,Chikkaballapur,35
+Karnataka,Chikmagalur,Chikmagalur,34
+Karnataka,Chitradurga,Chitradurga,26
+Karnataka,Dakshina Kannada,Mangalore,27
+Karnataka,Davanagere,Davangere,31
+Karnataka,Dharwad,Dharwad,32
+Karnataka,Gadaga,Gadag-Betageri,30
+Karnataka,Kalaburagi,Kalaburagi,31
+Karnataka,Hassan,Hassan,31
+Karnataka,Haveri,Haveri,30
+Karnataka,Kodagu,Madikeri,32
+Karnataka,Kolar,Kolar,33
+Karnataka,Koppal,Koppal,33
+Karnataka,Mandya,Mandya,31
+Karnataka,Mysore,Mysore,29
+Karnataka,Raichur,Raichur,28
+Karnataka,Ramanagara,Ramanagara,27
+Karnataka,Shimoga,Shimoga,31
+Karnataka,Tumakuru,Tumakuru,30
+Karnataka,Udupi,Udupi,26
+Karnataka,Uttara Kannada,Karwar,29
+Karnataka,Vijayanagara,Hospete,28
+Karnataka,Bijapur,Bijapur,29
+Karnataka,Yadgir,Yadgir,26
+Kerala,Alappuzha,Alappuzha,35
+Kerala,Ernakulam,Kakkanad,34
+Kerala,Idukki,Painavu,30
+Kerala,Kannur,Kannur,37
+Kerala,Kasaragod,Kasaragod,38
+Kerala,Kollam,Kollam,29
+Kerala,Kottayam,Kottayam,36
+Kerala,Kozhikode,Kozhikode,36
+Kerala,Malappuram,Malappuram,33
+Kerala,Palakkad,Palakkad,31
+Kerala,Pathanamthitta,Pathanamthitta,37
+Kerala,Thiruvananthapuram,Thiruvananthapuram,38
+Kerala,Thrissur,Thrissur,34
+Kerala,Wayanad,Kalpetta,30
+Madhya Pradesh,Agar Malwa,Agar,53
+Madhya Pradesh,Alirajpur,Alirajpur,24
+Madhya Pradesh,Anuppur,Anuppur,21
+Madhya Pradesh,Ashoknagar,Ashoknagar,23
+Madhya Pradesh,Balaghat,Balaghat,21
+Madhya Pradesh,Barwani,Barwani,22
+Madhya Pradesh,Betul,Betul,23
+Madhya Pradesh,Bhind,Bhind,19
+Madhya Pradesh,Bhopal,Bhopal,21
+Madhya Pradesh,Burhanpur,Burhanpur,19
+Madhya Pradesh,Chhatarpur,Chhatarpur,18
+Madhya Pradesh,Chhindwara,Chhindwara,21
+Madhya Pradesh,Damoh,Damoh,20
+Madhya Pradesh,Datia,Datia,22
+Madhya Pradesh,Dewas,Dewas,20
+Madhya Pradesh,Dhar,Dhar,20
+Madhya Pradesh,Dindori,Dindori,19
+Madhya Pradesh,Guna,Guna,23
+Madhya Pradesh,Gwalior,Gwalior,24
+Madhya Pradesh,Harda,Harda,20
+Madhya Pradesh,Hoshangabad,Hoshangabad,19
+Madhya Pradesh,Indore,Indore,23
+Madhya Pradesh,Jabalpur,Jabalpur,22
+Madhya Pradesh,Jhabua,Jhabua,24
+Madhya Pradesh,Katni,Katni,23
+Madhya Pradesh,Khandwa,Khandwa,21
+Madhya Pradesh,Khargone,Khargone,22
+Madhya Pradesh,Maihar,Maihar,20
+Madhya Pradesh,Mandla,Mandla,21
+Madhya Pradesh,Mandsaur,Mandsaur,21
+Madhya Pradesh,Mauganj,Mauganj,20
+Madhya Pradesh,Morena,Morena,21
+Madhya Pradesh,Narsinghpur,Narsinghpur,22
+Madhya Pradesh,Neemuch,Neemuch,21
+Madhya Pradesh,Niwari,Niwari,22
+Madhya Pradesh,Panna,Panna,20
+Madhya Pradesh,Pandhurna,Pandhurna,19
+Madhya Pradesh,Raisen,Raisen,23
+Madhya Pradesh,Rajgarh,Rajgarh,21
+Madhya Pradesh,Ratlam,Ratlam,23
+Madhya Pradesh,Rewa,Rewa,24
+Madhya Pradesh,Sagar,Sagar,21
+Madhya Pradesh,Satna,Satna,23
+Madhya Pradesh,Sehore,Sehore,24
+Madhya Pradesh,Seoni,Seoni,20
+Madhya Pradesh,Shahdol,Shahdol,22
+Madhya Pradesh,Shajapur,Shajapur,21
+Madhya Pradesh,Sheopur,Sheopur,24
+Madhya Pradesh,Shivpuri,Shivpuri,19
+Madhya Pradesh,Sidhi,Sidhi,20
+Madhya Pradesh,Singrauli,Waidhan,24
+Madhya Pradesh,Tikamgarh,Tikamgarh,19
+Madhya Pradesh,Ujjain,Ujjain,24
+Madhya Pradesh,Umaria,Umaria,21
+Madhya Pradesh,Vidisha,Vidisha,20
+Maharashtra,Ahmednagar,Ahmednagar,25
+Maharashtra,Akola,Akola,35
+Maharashtra,Amravati,Amravati,33
+Maharashtra,Aurangabad,Aurangabad,31
+Maharashtra,Beed,Beed,35
+Maharashtra,Bhandara,Bhandara,34
+Maharashtra,Buldhana,Buldhana,36
+Maharashtra,Chandrapur,Chandrapur,34
+Maharashtra,Osmanabad,Osmanabad,34
+Maharashtra,Dhule,Dhule,31
+Maharashtra,Gadchiroli,Gadchiroli,28
+Maharashtra,Gondia,Gondia,37
+Maharashtra,Hingoli,Hingoli,32
+Maharashtra,Jalgaon,Jalgaon,33
+Maharashtra,Jalna,Jalna,33
+Maharashtra,Kolhapur,Kolhapur,32
+Maharashtra,Latur,Latur,31
+Maharashtra,Mumbai City,Mumbai,37
+Maharashtra,Mumbai Suburban,Mumbai,35
+Maharashtra,Nagpur,Nagpur,34
+Maharashtra,Nanded,Nanded,35
+Maharashtra,Nandurbar,Nandurbar,29
+Maharashtra,Nashik,Nashik,33
+Maharashtra,Palghar,Palghar,34
+Maharashtra,Parbhani,Parbhani,33
+Maharashtra,Pune,Pune,28
+Maharashtra,Raigad,Alibag,28
+Maharashtra,Ratnagiri,Ratnagiri,33
+Maharashtra,Sangli,Sangli,36
+Maharashtra,Satara,Satara,36
+Maharashtra,Sindhudurg,Oras,35
+Maharashtra,Solapur,Solapur,30
+Maharashtra,Thane,Thane,36
+Maharashtra,Wardha,Wardha,29
+Maharashtra,Washim,Washim,28
+Maharashtra,Yavatmal,Yavatmal,37
+Manipur,Bishnupur,Bishnupur,12
+Manipur,Chandel,Chandel,6
+Manipur,Churachandpur,Churachandpur,6
+Manipur,Imphal East,Porompat,5
+Manipur,Imphal West,Lamphelpat,5
+Manipur,Jiribam,Jiribam,5
+Manipur,Kakching,Kakching,6
+Manipur,Kamjong,Kamjong,5
+Manipur,Kangpokpi,Kangpokpi,6
+Manipur,Noney,Noney,5
+Manipur,Pherzawl,Pherzawl,6
+Manipur,Senapati,Senapati,5
+Manipur,Tamenglong,Tamenglong,5
+Manipur,Tengnoupal,Tengnoupal,6
+Manipur,Thoubal,Thoubal,6
+Manipur,Ukhrul,Ukhrul,6
+Meghalaya,East Garo Hills,Williamnagar,15
+Meghalaya,East Jaintia Hills,Khliehriat,7
+Meghalaya,East Khasi Hills,Shillong,6
+Meghalaya,Eastern West Khasi Hills,Nongstoin,6
+Meghalaya,North Garo Hills,Mendi,7
+Meghalaya,Ri-Bhoi,Nongpoh,6
+Meghalaya,South Garo Hills,Baghmara,7
+Meghalaya,South West Garo Hills,Ampati,7
+Meghalaya,South West Khasi Hills,Mawkma,6
+Meghalaya,West Garo Hills,Tura,7
+Meghalaya,West Jaintia Hills,Jowai,7
+Meghalaya,West Khasi Hills,Nongkhlaw,6
+Mizoram,Aizawl,Aizawl,15
+Mizoram,Champhai,Champhai,5
+Mizoram,Hnahthial,Hnahthial,5
+Mizoram,Khawzawl,Khawzawl,6
+Mizoram,Kolasib,Kolasib,5
+Mizoram,Lawngtlai,Lawngtlai,5
+Mizoram,Lunglei,Lunglei,5
+Mizoram,Mamit,Mamit,6
+Mizoram,Saitual,Saitual,6
+Mizoram,Serchhip,Serchhip,5
+Mizoram,Siaha,Siaha,7
+Nagaland,Chumukedima,Chumukedima,14
+Nagaland,Dimapur,Dimapur,7
+Nagaland,Kiphire,Kiphire,5
+Nagaland,Kohima,Kohima,6
+Nagaland,Longleng,Longleng,6
+Nagaland,Mokokchung,Mokokchung,6
+Nagaland,Mon,Mon,5
+Nagaland,Niuland,Niuland,7
+Nagaland,Noklak,Noklak,5
+Nagaland,Peren,Peren,7
+Nagaland,Phek,Phek,6
+Nagaland,Shamator,Shamator,5
+Nagaland,Tuensang,Tuensang,7
+Nagaland,Wokha,Wokha,5
+Nagaland,Zunheboto,Zunheboto,7
+Nagaland,Tseminyü,Tseminyü,7
+Odisha,Angul,Angul,26
+Odisha,Balangir,Balangir,22
+Odisha,Balasore,Balasore,21
+Odisha,Bargarh,Bargarh,19
+Odisha,Bhadrak,Bhadrak,19
+Odisha,Boudh,Boudh,17
+Odisha,Cuttack,Cuttack,19
+Odisha,Deogarh,Deogarh,22
+Odisha,Dhenkanal,Dhenkanal,22
+Odisha,Gajapati,Paralakhemundi,19
+Odisha,Ganjam,Brahmapur,22
+Odisha,Jagatsinghpur,Jagatsinghpur,22
+Odisha,Jajpur,Jajpur,17
+Odisha,Jharsuguda,Jharsuguda,20
+Odisha,Kalahandi,Bhawanipatna,22
+Odisha,Kandhamal,Phulbani,22
+Odisha,Kendrapara,Kendrapara,19
+Odisha,Kendujhar,Kendujhar,22
+Odisha,Khordha,Bhubaneswar,17
+Odisha,Koraput,Koraput,20
+Odisha,Malkangiri,Malkangiri,21
+Odisha,Mayurbhanj,Baripada,22
+Odisha,Nabarangpur,Nabarangpur,22
+Odisha,Nayagarh,Nayagarh,20
+Odisha,Nuapada,Nuapada,18
+Odisha,Puri,Puri,20
+Odisha,Rayagada,Rayagada,17
+Odisha,Sambalpur,Sambalpur,19
+Odisha,Subarnapur,Sonepur,23
+Odisha,Sundargarh,Sundargarh,21
+Punjab,Amritsar,Amritsar,34
+Punjab,Barnala,Barnala,15
+Punjab,Bathinda,Bathinda,18
+Punjab,Faridkot,Faridkot,14
+Punjab,Fatehgarh Sahib,Fatehgarh Sahib,17
+Punjab,Fazilka,Fazilka,18
+Punjab,Firozpur,Firozpur,16
+Punjab,Gurdaspur,Gurdaspur,16
+Punjab,Hoshiarpur,Hoshiarpur,16
+Punjab,Jalandhar,Jalandhar,15
+Punjab,Kapurthala,Kapurthala,16
+Punjab,Ludhiana,Ludhiana,16
+Punjab,Malerkotla,Malerkotla,16
+Punjab,Mansa,Mansa,15
+Punjab,Moga,Moga,14
+Punjab,Sri Muktsar Sahib,Sri Muktsar Sahib,18
+Punjab,Pathankot,Pathankot,14
+Punjab,Patiala,Patiala,17
+Punjab,Rupnagar,Rupnagar,14
+Punjab,Sahibzada Ajit Singh Nagar,Mohali,18
+Punjab,Sangrur,Sangrur,14
+Punjab,Shaheed Bhagat Singh Nagar,Nawanshahr,14
+Punjab,Tarn Taran,Tarn Taran,17
+Rajasthan,Ajmer,Ajmer,38
+Rajasthan,Alwar,Alwar,16
+Rajasthan,Anupgarh,Anupgarh,17
+Rajasthan,Balotra,Balotra,14
+Rajasthan,Banswara,Banswara,14
+Rajasthan,Baran,Baran,17
+Rajasthan,Barmer,Barmer,17
+Rajasthan,Beawar,Beawar,14
+Rajasthan,Bharatpur,Bharatpur,15
+Rajasthan,Bhilwara,Bhilwara,16
+Rajasthan,Bikaner,Bikaner,16
+Rajasthan,Bundi,Bundi,14
+Rajasthan,Chittorgarh,Chittorgarh,14
+Rajasthan,Churu,Churu,17
+Rajasthan,Dausa,Dausa,17
+Rajasthan,Deeg,Deeg,15
+Rajasthan,Didwana-Kuchaman,Didwana,13
+Rajasthan,Dholpur,Dholpur,16
+Rajasthan,Dudu,Dudu,14
+Rajasthan,Gangapur City,Gangapur City,15
+Rajasthan,Hanumangarh,Hanumangarh,14
+Rajasthan,Jaipur,Jaipur,16
+Rajasthan,Jaipur Rural,Jaipur,13
+Rajasthan,Jaisalmer,Jaisalmer,13
+Rajasthan,Jalore,Jalore,16
+Rajasthan,Jhalawar,Jhalawar,17
+Rajasthan,Jhunjhunu,Jhunjhunu,17
+Rajasthan,Jodhpur,Jodhpur,17
+Rajasthan,Jodhpur Rural,Jodhpur,16
+Rajasthan,Karauli,Karauli,13
+Rajasthan,Kekri,Kekri,14
+Rajasthan,Khairthal-Tijara,Khairthal,17
+Rajasthan,Kota,Kota,14
+Rajasthan,Kotputli-Behror,Kotputli,14
+Rajasthan,Nagaur,Nagaur,17
+Rajasthan,Neem Ka Thana,Neem Ka Thana,14
+Rajasthan,Pali,Pali,17
+Rajasthan,Phalodi,Phalodi,15
+Rajasthan,Pratapgarh,Pratapgarh,16
+Rajasthan,Rajsamand,Rajsamand,14
+Rajasthan,Salumbar,Salumbar,15
+Rajasthan,Sanchore,Sanchore,17
+Rajasthan,Sawai Madhopur,Sawai Madhopur,15
+Rajasthan,Shahpura,Shahpura,17
+Rajasthan,Sikar,Sikar,15
+Rajasthan,Sirohi,Sirohi,16
+Rajasthan,Sri Ganganagar,Sri Ganganagar,13
+Rajasthan,Tonk,Tonk,17
+Rajasthan,Udaipur,Udaipur,13
+Rajasthan,Viratnagar,Viratnagar,14
+Sikkim,Gangtok,Gangtok,7
+Sikkim,Gyalshing,Gyalshing,5
+Sikkim,Mangan,Mangan,5
+Sikkim,Namchi,Namchi,6
+Sikkim,Pakyong,Pakyong,6
+Sikkim,Soreng,Soreng,6
+Tamil Nadu,Ariyalur,Ariyalur,123
+Tamil Nadu,Chengalpattu,Chengalpattu,57
+Tamil Nadu,Chennai,Chennai,56
+Tamil Nadu,Coimbatore,Coimbatore,70
+Tamil Nadu,Cuddalore,Cuddalore,54
+Tamil Nadu,Dharmapuri,Dharmapuri,67
+Tamil Nadu,Dindigul,Dindigul,55
+Tamil Nadu,Erode,Erode,56
+Tamil Nadu,Kallakurichi,Kallakurichi,60
+Tamil Nadu,Kanchipuram,Kanchipuram,62
+Tamil Nadu,Kanyakumari,Nagercoil,55
+Tamil Nadu,Karur,Karur,58
+Tamil Nadu,Krishnagiri,Krishnagiri,57
+Tamil Nadu,Madurai,Madurai,64
+Tamil Nadu,Mayiladuthurai,Mayiladuthurai,70
+Tamil Nadu,Nagapattinam,Nagapattinam,66
+Tamil Nadu,Namakkal,Namakkal,54
+Tamil Nadu,Nilgiris,Udhagamandalam,59
+Tamil Nadu,Perambalur,Perambalur,63
+Tamil Nadu,Pudukkottai,Pudukkottai,69
+Tamil Nadu,Ramanathapuram,Ramanathapuram,60
+Tamil Nadu,Ranipet,Ranipet,66
+Tamil Nadu,Salem,Salem,57
+Tamil Nadu,Sivaganga,Sivaganga,52
+Tamil Nadu,Tenkasi,Tenkasi,57
+Tamil Nadu,Thanjavur,Thanjavur,59
+Tamil Nadu,Theni,Theni,67
+Tamil Nadu,Thoothukudi,Thoothukudi,54
+Tamil Nadu,Tiruchirappalli,Tiruchirappalli,56
+Tamil Nadu,Tirunelveli,Tirunelveli,66
+Tamil Nadu,Tirupattur,Tirupattur,63
+Tamil Nadu,Tiruppur,Tiruppur,59
+Tamil Nadu,Tiruvallur,Tiruvallur,53
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,69
+Tamil Nadu,Tiruvarur,Tiruvarur,68
+Tamil Nadu,Vellore,Vellore,55
+Tamil Nadu,Viluppuram,Viluppuram,56
+Tamil Nadu,Virudhunagar,Virudhunagar,57
+Telangana,Adilabad,Adilabad,21
+Telangana,Bhadradri Kothagudem,Kothagudem,26
+Telangana,Hyderabad,Hyderabad,20
+Telangana,Jagtial,Jagtial,26
+Telangana,Jangaon,Jangaon,26
+Telangana,Jayashankar Bhupalpally,Bhupalpally,22
+Telangana,Jogulamba Gadwal,Gadwal,26
+Telangana,Kamareddy,Kamareddy,20
+Telangana,Karimnagar,Karimnagar,27
+Telangana,Khammam,Khammam,21
+Telangana,Komaram Bheem Asifabad,Asifabad,26
+Telangana,Mahabubabad,Mahabubabad,22
+Telangana,Mahabubnagar,Mahabubnagar,21
+Telangana,Mancherial,Mancherial,22
+Telangana,Medak,Medak,27
+Telangana,Medchal-Malkajgiri,Medchal,24
+Telangana,Mulugu,Mulugu,26
+Telangana,Nagarkurnool,Nagarkurnool,23
+Telangana,Nalgonda,Nalgonda,23
+Telangana,Narayanpet,Narayanpet,26
+Telangana,Nirmal,Nirmal,25
+Telangana,Nizamabad,Nizamabad,22
+Telangana,Peddapalli,Peddapalli,25
+Telangana,Rajanna Sircilla,Sircilla,26
+Telangana,Rangareddy,Shamshabad,20
+Telangana,Sangareddy,Sangareddy,26
+Telangana,Siddipet,Siddipet,24
+Telangana,Suryapet,Suryapet,23
+Telangana,Vikarabad,Vikarabad,26
+Telangana,Wanaparthy,Wanaparthy,21
+Telangana,Warangal Rural,Warangal,27
+Telangana,Warangal Urban,Warangal,27
+Telangana,Yadadri Bhuvanagiri,Bhuvanagiri,22
+Tripura,Dhalai,Ambassa,10
+Tripura,Gomati,Udaipur,10
+Tripura,Khowai,Khowai,8
+Tripura,North Tripura,Dharmanagar,10
+Tripura,Sepahijala,Bishramganj,8
+Tripura,South Tripura,Belonia,10
+Tripura,Unakoti,Kailashahar,10
+Tripura,West Tripura,Agartala,9
+Uttar Pradesh,Agra,Agra,75
+Uttar Pradesh,Aligarh,Aligarh,18
+Uttar Pradesh,Ambedkar Nagar,Akbarpur,19
+Uttar Pradesh,Amethi,Amethi,19
+Uttar Pradesh,Amroha,Amroha,21
+Uttar Pradesh,Auraiya,Auraiya,19
+Uttar Pradesh,Ayodhya,Ayodhya,20
+Uttar Pradesh,Azamgarh,Azamgarh,23
+Uttar Pradesh,Baghpat,Baghpat,21
+Uttar Pradesh,Bahraich,Bahraich,20
+Uttar Pradesh,Ballia,Ballia,21
+Uttar Pradesh,Balrampur,Balrampur,20
+Uttar Pradesh,Banda,Banda,23
+Uttar Pradesh,Barabanki,Barabanki,18
+Uttar Pradesh,Bareilly,Bareilly,19
+Uttar Pradesh,Basti,Basti,22
+Uttar Pradesh,Bhadohi,Bhadohi,22
+Uttar Pradesh,Bijnor,Bijnor,19
+Uttar Pradesh,Budaun,Budaun,19
+Uttar Pradesh,Bulandshahr,Bulandshahr,20
+Uttar Pradesh,Chandauli,Chandauli,18
+Uttar Pradesh,Chitrakoot,Karwi,21
+Uttar Pradesh,Deoria,Deoria,19
+Uttar Pradesh,Etah,Etah,18
+Uttar Pradesh,Etawah,Etawah,18
+Uttar Pradesh,Farrukhabad,Farrukhabad,18
+Uttar Pradesh,Fatehpur,Fatehpur,18
+Uttar Pradesh,Firozabad,Firozabad,19
+Uttar Pradesh,Gautam Buddha Nagar,Noida,19
+Uttar Pradesh,Ghaziabad,Ghaziabad,18
+Uttar Pradesh,Ghazipur,Ghazipur,22
+Uttar Pradesh,Gonda,Gonda,21
+Uttar Pradesh,Gorakhpur,Gorakhpur,19
+Uttar Pradesh,Hamirpur,Hamirpur,19
+Uttar Pradesh,Hapur,Hapur,19
+Uttar Pradesh,Hardoi,Hardoi,20
+Uttar Pradesh,Hathras,Hathras,20
+Uttar Pradesh,Jalaun,Orai,22
+Uttar Pradesh,Jaunpur,Jaunpur,20
+Uttar Pradesh,Jhansi,Jhansi,21
+Uttar Pradesh,Kannauj,Kannauj,21
+Uttar Pradesh,Kanpur Dehat,Akhilabad,23
+Uttar Pradesh,Kanpur Nagar,Kanpur,22
+Uttar Pradesh,Kasganj,Kasganj,18
+Uttar Pradesh,Kaushambi,Manjhanpur,22
+Uttar Pradesh,Kheri,Kheri,19
+Uttar Pradesh,Kushinagar,Padrauna,20
+Uttar Pradesh,Lalitpur,Lalitpur,22
+Uttar Pradesh,Lucknow,Lucknow,22
+Uttar Pradesh,Maharajganj,Maharajganj,23
+Uttar Pradesh,Mahoba,Mahoba,23
+Uttar Pradesh,Mainpuri,Mainpuri,21
+Uttar Pradesh,Mathura,Mathura,21
+Uttar Pradesh,Mau,Mau,18
+Uttar Pradesh,Meerut,Meerut,19
+Uttar Pradesh,Mirzapur,Mirzapur,22
+Uttar Pradesh,Moradabad,Moradabad,23
+Uttar Pradesh,Muzaffarnagar,Muzaffarnagar,22
+Uttar Pradesh,Pilibhit,Pilibhit,23
+Uttar Pradesh,Pratapgarh,Pratapgarh,19
+Uttar Pradesh,Prayagraj,Prayagraj,21
+Uttar Pradesh,Raebareli,Raebareli,22
+Uttar Pradesh,Rampur,Rampur,20
+Uttar Pradesh,Saharanpur,Saharanpur,20
+Uttar Pradesh,Sambhal,Sambhal,22
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad,20
+Uttar Pradesh,Shahjahanpur,Shahjahanpur,20
+Uttar Pradesh,Shamli,Shamli,20
+Uttar Pradesh,Shravasti,Bhinga,20
+Uttar Pradesh,Siddharthnagar,Nautanwa,19
+Uttar Pradesh,Sitapur,Sitapur,24
+Uttar Pradesh,Sonbhadra,Robertsganj,19
+Uttar Pradesh,Sultanpur,Sultanpur,20
+Uttar Pradesh,Unnao,Unnao,24
+Uttar Pradesh,Varanasi,Varanasi,17
+Uttarakhand,Almora,Almora,26
+Uttarakhand,Bageshwar,Bageshwar,14
+Uttarakhand,Chamoli,Gopeshwar,15
+Uttarakhand,Champawat,Champawat,15
+Uttarakhand,Dehradun,Dehradun,15
+Uttarakhand,Haridwar,Haridwar,16
+Uttarakhand,Nainital,Nainital,13
+Uttarakhand,Pauri Garhwal,Pauri,15
+Uttarakhand,Pithoragarh,Pithoragarh,13
+Uttarakhand,Rudraprayag,Rudraprayag,16
+Uttarakhand,Tehri Garhwal,New Tehri,17
+Uttarakhand,Udham Singh Nagar,Rudrapur,15
+Uttarakhand,Uttarkashi,Uttarkashi,15
+West Bengal,Alipurduar,Alipurduar,28
+West Bengal,Bankura,Bankura,26
+West Bengal,Birbhum,Suri,22
+West Bengal,Cooch Behar,Cooch Behar,26
+West Bengal,Dakshin Dinajpur,Balurghat,22
+West Bengal,Darjeeling,Darjeeling,26
+West Bengal,Hooghly,Chinsurah,24
+West Bengal,Howrah,Howrah,24
+West Bengal,Jalpaiguri,Jalpaiguri,22
+West Bengal,Jhargram,Jhargram,25
+West Bengal,Kalimpong,Kalimpong,22
+West Bengal,Kolkata,Kolkata,22
+West Bengal,Malda,English Bazar,27
+West Bengal,Murshidabad,Berhampore,25
+West Bengal,Nadia,Krishnanagar,21
+West Bengal,Paschim Bardhaman,Asansol,24
+West Bengal,Paschim Medinipur,Midnapore,21
+West Bengal,Purba Bardhaman,Burdwan,24
+West Bengal,Purba Medinipur,Tamluk,25
+West Bengal,Purulia,Purulia,24
+West Bengal,South 24 Parganas,Alipore,23
+West Bengal,Uttar Dinajpur,Raiganj,22
+West Bengal,North 24 Parganas,Barasat,21
+Andaman and Nicobar Islands,Nicobar,Car Nicobar,15
+Andaman and Nicobar Islands,North and Middle Andaman,Mayabunder,10
+Andaman and Nicobar Islands,South Andaman,Port Blair,10
+Chandigarh,Chandigarh,Chandigarh,18
+Dadra and Nagar Haveli and Daman and Diu,Daman,Daman,9
+Dadra and Nagar Haveli and Daman and Diu,Diu,Diu,8
+Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli,Silvassa,7
+Delhi,Central Delhi,Delhi,17
+Delhi,East Delhi,Delhi,17
+Delhi,New Delhi,Delhi,20
+Delhi,North Delhi,Delhi,19
+Delhi,North East Delhi,Delhi,22
+Delhi,North West Delhi,Delhi,18
+Delhi,Shahdara,Delhi,18
+Delhi,South Delhi,Delhi,20
+Delhi,South East Delhi,Delhi,21
+Delhi,South West Delhi,Delhi,21
+Delhi,West Delhi,Delhi,21
+Jammu and Kashmir,Anantnag,Anantnag,27
+Jammu and Kashmir,Bandipora,Bandipora,10
+Jammu and Kashmir,Baramulla,Baramulla,12
+Jammu and Kashmir,Budgam,Budgam,10
+Jammu and Kashmir,Doda,Doda,12
+Jammu and Kashmir,Ganderbal,Ganderbal,10
+Jammu and Kashmir,Jammu,Jammu,11
+Jammu and Kashmir,Kathua,Kathua,10
+Jammu and Kashmir,Kishtwar,Kishtwar,10
+Jammu and Kashmir,Kulgam,Kulgam,10
+Jammu and Kashmir,Kupwara,Kupwara,11
+Jammu and Kashmir,Poonch,Poonch,12
+Jammu and Kashmir,Pulwama,Pulwama,10
+Jammu and Kashmir,Rajouri,Rajouri,13
+Jammu and Kashmir,Ramban,Ramban,12
+Jammu and Kashmir,Reasi,Reasi,11
+Jammu and Kashmir,Samba,Samba,12
+Jammu and Kashmir,Shopian,Shopian,12
+Jammu and Kashmir,Srinagar,Srinagar,10
+Jammu and Kashmir,Udhampur,Udhampur,10
